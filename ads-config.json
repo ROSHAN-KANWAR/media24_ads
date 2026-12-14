@@ -1,10 +1,11 @@
 {
   "enabled": true,
   "popupBanner": {
+    "_guide": "frequency options: once_per_session | cooldown_hours | once_per_day | once_ever | always",
     "_positionNote": "Startup Popup: App open hone par screen ke beech me",
     "enabled": true,
     "bannerId": "samvad_popup_v1",
-    "frequency": "once_per_session",
+    "frequency": "always",
     "cooldownHours": 3,
     "imageUrl": "https://samvad.cg.nic.in/displaydocs/Banner/300x250.jpg",
     "clickUrl": "",
