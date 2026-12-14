@@ -54,10 +54,10 @@
   },
   "surveyBanner": {
     "_positionNote": "Home Screen: Public Survey / Feedback Card (In-App WebView me khulega)",
-    "enabled": false,
+    "enabled": true,
     "title": "जनता की राय / सर्वे में भाग लें",
     "subtitle": "अपने क्षेत्र की समस्या या राय हमें भेजें",
     "buttonText": "सर्वे भरें",
-    "formUrl": ""
+    "formUrl": "https://forms.gle/JCZWEyqfL1RiMppD9"
   }
 }
