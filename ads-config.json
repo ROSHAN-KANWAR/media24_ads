@@ -20,8 +20,8 @@
     },
     "inFeedBanner": {
       "_positionNote": "Home Feed: Har 5 news cards ke baad",
-      "enabled": false,
-      "imageUrl": "",
+      "enabled": true,
+      "imageUrl": "https://media24news.in/wp-content/uploads/2026/05/GIF_20241228_095707_181.gif",
       "clickUrl": "",
       "everyNPosts": 5
     },
