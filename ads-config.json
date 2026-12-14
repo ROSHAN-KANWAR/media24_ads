@@ -1,52 +1,69 @@
 {
   "enabled": true,
   "popupBanner": {
-    "_guide": "frequency options: once_per_session | cooldown_hours | once_per_day | once_ever | always",
     "_positionNote": "Startup Popup: App open hone par screen ke beech me",
+    "_recommendedSize": "600x500 px (or 300x250 px) | JPG/PNG/GIF under 300KB",
     "enabled": true,
     "bannerId": "samvad_popup_v1",
-    "frequency": "always",
+    "frequency": "once_per_session",
     "cooldownHours": 3,
     "imageUrl": "https://samvad.cg.nic.in/displaydocs/Banner/300x250.jpg",
+    "clickUrl": "https://media24news.in/",
+    "ctaText": "पूरी जानकारी देखें",
+    "label": "विज्ञापन / सूचना"
+  },
+  "articlePopupBanner": {
+    "_positionNote": "Post Click Popup: Har N news post kholne par screen ke beech me",
+    "_recommendedSize": "600x500 px (or 300x250 px) | JPG/PNG/GIF under 300KB",
+    "enabled": true,
+    "everyNClicks": 3,
+    "imageUrl": "https://samvad.cg.nic.in/displaydocs/Banner/300x250.jpg",
     "clickUrl": "",
+    "ctaText": "पूरी जानकारी देखें",
     "label": "विज्ञापन / सूचना"
   },
   "homeBanners": {
     "topBanner": {
       "_positionNote": "Home Screen: Category tabs ke neeche aur Breaking News ke upar",
-      "enabled": true,
-      "imageUrl": "https://media24news.in/wp-content/uploads/2026/09/20210102_004815-1-1-2-1.gif",
+      "_recommendedSize": "800x120 px (or 728x90 px) | Strip Banner under 200KB",
+      "enabled": false,
+      "imageUrl": "",
       "clickUrl": ""
     },
     "inFeedBanner": {
       "_positionNote": "Home Feed: Har 5 news cards ke baad",
-      "enabled": true,
-      "imageUrl": "https://media24news.in/wp-content/uploads/2026/05/GIF_20241228_095707_181.gif",
+      "_recommendedSize": "800x400 px (or 600x300 px) | 2:1 Box Banner under 300KB",
+      "enabled": false,
+      "imageUrl": "",
       "clickUrl": "",
       "everyNPosts": 5
     },
     "stickyBottomBanner": {
       "_positionNote": "Home Screen: Bottom tab bar ke bilkul upar chipka hua",
-      "enabled": true,
-      "imageUrl": "https://media24news.in/wp-content/uploads/2026/09/20210102_004815-1-1-2-1.gif",
+      "_recommendedSize": "800x120 px (or 728x90 px) | Strip Banner under 200KB",
+      "enabled": false,
+      "imageUrl": "",
       "clickUrl": ""
     }
   },
   "articleBanners": {
     "topBanner": {
       "_positionNote": "Post Detail: Headline/Photo ke neeche (khabar shuru hone se pehle)",
+      "_recommendedSize": "800x180 px (or 728x150 px) | Slim Banner under 200KB",
       "enabled": true,
       "imageUrl": "https://media24news.in/wp-content/uploads/2026/11/IMG-20261123-WA0003-212x300.jpg",
       "clickUrl": ""
     },
     "middleBanner": {
       "_positionNote": "Post Detail: Khabar ke 2-3 paragraph padhne ke baad",
+      "_recommendedSize": "800x400 px (or 600x300 px) | 2:1 Box Banner under 300KB",
       "enabled": true,
       "imageUrl": "https://media24news.in/wp-content/uploads/2026/05/GIF_20241228_095707_181.gif",
       "clickUrl": ""
     },
     "bottomBanner": {
       "_positionNote": "Post Detail: Poori khabar khatam hone ke baad (Share button ke upar)",
+      "_recommendedSize": "800x400 px (or 600x300 px) | 2:1 Box Banner under 300KB",
       "enabled": true,
       "imageUrl": "https://media24news.in/wp-content/uploads/2026/09/20210102_004815-1-1-2-1.gif",
       "clickUrl": ""
@@ -54,10 +71,10 @@
   },
   "surveyBanner": {
     "_positionNote": "Home Screen: Public Survey / Feedback Card (In-App WebView me khulega)",
-    "enabled": true,
+    "enabled": false,
     "title": "जनता की राय / सर्वे में भाग लें",
     "subtitle": "अपने क्षेत्र की समस्या या राय हमें भेजें",
     "buttonText": "सर्वे भरें",
-    "formUrl": "https://forms.gle/JCZWEyqfL1RiMppD9"
+    "formUrl": ""
   }
 }
