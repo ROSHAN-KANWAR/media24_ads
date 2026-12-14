@@ -8,7 +8,7 @@
     "frequency": "always",
     "cooldownHours": 3,
     "imageUrl": "https://samvad.cg.nic.in/displaydocs/Banner/300x250.jpg",
-    "clickUrl": "https://media24news.in/",
+    "clickUrl": "https://forms.gle/LiMzsTh4Ci1DmnAA8",
     "ctaText": "पूरी जानकारी देखें",
     "label": "विज्ञापन / सूचना"
   },
@@ -52,7 +52,7 @@
       "_recommendedSize": "800x180 px (or 728x150 px) | Slim Banner under 200KB",
       "enabled": true,
       "imageUrl": "https://media24news.in/wp-content/uploads/2026/11/IMG-20261123-WA0003-212x300.jpg",
-      "clickUrl": ""
+      "clickUrl": "https://forms.gle/LiMzsTh4Ci1DmnAA8"
     },
     "middleBanner": {
       "_positionNote": "Post Detail: Khabar ke 2-3 paragraph padhne ke baad",
