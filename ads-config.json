@@ -5,7 +5,7 @@
     "_recommendedSize": "600x500 px (or 300x250 px) | JPG/PNG/GIF under 300KB",
     "enabled": true,
     "bannerId": "samvad_popup_v1",
-    "frequency": "once_per_session",
+    "frequency": "always",
     "cooldownHours": 3,
     "imageUrl": "https://samvad.cg.nic.in/displaydocs/Banner/300x250.jpg",
     "clickUrl": "https://media24news.in/",
