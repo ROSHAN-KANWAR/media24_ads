@@ -14,8 +14,8 @@
   "homeBanners": {
     "topBanner": {
       "_positionNote": "Home Screen: Category tabs ke neeche aur Breaking News ke upar",
-      "enabled": false,
-      "imageUrl": "",
+      "enabled": true,
+      "imageUrl": "https://media24news.in/wp-content/uploads/2026/09/20210102_004815-1-1-2-1.gif",
       "clickUrl": ""
     },
     "inFeedBanner": {
@@ -27,8 +27,8 @@
     },
     "stickyBottomBanner": {
       "_positionNote": "Home Screen: Bottom tab bar ke bilkul upar chipka hua",
-      "enabled": false,
-      "imageUrl": "",
+      "enabled": true,
+      "imageUrl": "https://media24news.in/wp-content/uploads/2026/09/20210102_004815-1-1-2-1.gif",
       "clickUrl": ""
     }
   },
