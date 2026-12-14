@@ -5,11 +5,11 @@
     "_recommendedSize": "600x500 px (or 300x250 px) | JPG/PNG/GIF under 300KB",
     "enabled": true,
     "bannerId": "samvad_popup_v1",
-    "frequency": "always",
+    "frequency": "once_per_session",
     "cooldownHours": 3,
     "imageUrl": "https://samvad.cg.nic.in/displaydocs/Banner/300x250.jpg",
-    "clickUrl": "https://forms.gle/LiMzsTh4Ci1DmnAA8",
-    "ctaText": "पूरी जानकारी देखें",
+    "clickUrl": "https://forms.gle/4Q2bdctWxntronVc9",
+    "ctaText": "पूरी जानकारी दे",
     "label": "विज्ञापन / सूचना"
   },
   "articlePopupBanner": {
@@ -28,7 +28,8 @@
       "_recommendedSize": "800x120 px (or 728x90 px) | Strip Banner under 200KB",
       "enabled": false,
       "imageUrl": "",
-      "clickUrl": ""
+      "clickUrl": "",
+      "ctaText": ""
     },
     "inFeedBanner": {
       "_positionNote": "Home Feed: Har 5 news cards ke baad",
@@ -36,6 +37,7 @@
       "enabled": false,
       "imageUrl": "",
       "clickUrl": "",
+      "ctaText": "",
       "everyNPosts": 5
     },
     "stickyBottomBanner": {
@@ -43,7 +45,8 @@
       "_recommendedSize": "800x120 px (or 728x90 px) | Strip Banner under 200KB",
       "enabled": false,
       "imageUrl": "",
-      "clickUrl": ""
+      "clickUrl": "",
+      "ctaText": ""
     }
   },
   "articleBanners": {
@@ -52,21 +55,24 @@
       "_recommendedSize": "800x180 px (or 728x150 px) | Slim Banner under 200KB",
       "enabled": true,
       "imageUrl": "https://media24news.in/wp-content/uploads/2026/11/IMG-20261123-WA0003-212x300.jpg",
-      "clickUrl": "https://forms.gle/LiMzsTh4Ci1DmnAA8"
+      "clickUrl": "https://forms.gle/4Q2bdctWxntronVc9",
+      "ctaText": "अधिक जानकारी"
     },
     "middleBanner": {
       "_positionNote": "Post Detail: Khabar ke 2-3 paragraph padhne ke baad",
       "_recommendedSize": "800x400 px (or 600x300 px) | 2:1 Box Banner under 300KB",
       "enabled": true,
       "imageUrl": "https://media24news.in/wp-content/uploads/2026/05/GIF_20241228_095707_181.gif",
-      "clickUrl": ""
+      "clickUrl": "",
+      "ctaText": ""
     },
     "bottomBanner": {
       "_positionNote": "Post Detail: Poori khabar khatam hone ke baad (Share button ke upar)",
       "_recommendedSize": "800x400 px (or 600x300 px) | 2:1 Box Banner under 300KB",
       "enabled": true,
       "imageUrl": "https://media24news.in/wp-content/uploads/2026/09/20210102_004815-1-1-2-1.gif",
-      "clickUrl": ""
+      "clickUrl": "https://forms.gle/4Q2bdctWxntronVc9",
+      "ctaText": "More Detail"
     }
   },
   "surveyBanner": {
