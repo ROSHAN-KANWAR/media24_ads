@@ -8,8 +8,8 @@
     "frequency": "once_per_session",
     "cooldownHours": 3,
     "imageUrl": "https://samvad.cg.nic.in/displaydocs/Banner/300x250.jpg",
-    "clickUrl": "https://forms.gle/4Q2bdctWxntronVc9",
-    "ctaText": "पूरी जानकारी देखें",
+    "clickUrl": "",
+    "ctaText": "",
     "label": "विज्ञापन / सूचना"
   },
   "articlePopupBanner": {
@@ -53,7 +53,7 @@
     "stickyBottomBanner": {
       "_positionNote": "Home Screen: Bottom tab bar ke bilkul upar chipka hua",
       "_recommendedSize": "800x120 px (or 728x90 px) | Strip Banner under 200KB",
-      "enabled": false,
+      "enabled": true,
       "imageUrl": "https://raw.githubusercontent.com/ROSHAN-KANWAR/media24_ads/main/1798360111402.png",
       "clickUrl": "",
       "ctaText": ""
@@ -71,7 +71,7 @@
     "topBanner": {
       "_positionNote": "Post Detail: Headline/Photo ke neeche (khabar shuru hone se pehle)",
       "_recommendedSize": "800x180 px (or 728x150 px) | Slim Banner under 200KB",
-      "enabled": true,
+      "enabled": false,
       "imageUrl": "https://media24news.in/wp-content/uploads/2026/11/IMG-20261123-WA0003-212x300.jpg",
       "clickUrl": "https://forms.gle/4Q2bdctWxntronVc9",
       "ctaText": "अधिक जानकारी"
@@ -80,7 +80,7 @@
       "_positionNote": "Post Detail: Khabar ke 2nd paragraph ke baad",
       "_recommendedSize": "800x400 px (or 600x300 px) | 2:1 Box Banner under 300KB",
       "enabled": true,
-      "imageUrl": "https://media24news.in/wp-content/uploads/2026/05/GIF_20241228_095707_181.gif",
+      "imageUrl": "https://media24news.in/wp-content/uploads/2026/09/20210102_004815-1-1-2-1.gif",
       "clickUrl": "",
       "ctaText": ""
     },
@@ -104,9 +104,9 @@
       "_positionNote": "Post Detail: Poori khabar khatam hone ke baad (Share button ke upar)",
       "_recommendedSize": "800x400 px (or 600x300 px) | 2:1 Box Banner under 300KB",
       "enabled": true,
-      "imageUrl": "https://media24news.in/wp-content/uploads/2026/09/20210102_004815-1-1-2-1.gif",
-      "clickUrl": "https://forms.gle/4Q2bdctWxntronVc9",
-      "ctaText": "More Detail"
+      "imageUrl": "https://media24news.in/wp-content/uploads/2026/05/GIF_20241228_095707_181.gif",
+      "clickUrl": "",
+      "ctaText": ""
     }
   },
   "surveyBanner": {
