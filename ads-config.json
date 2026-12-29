@@ -7,7 +7,7 @@
     "bannerId": "samvad_popup_v1",
     "frequency": "once_per_session",
     "cooldownHours": 3,
-    "imageUrl": "https://samvad.cg.nic.in/displaydocs/Banner/300x250.jpg",
+    "imageUrl": "https://samvad.cg.nic.in/displaydocs/PopupImage/800x%20600.jpg",
     "clickUrl": "",
     "ctaText": "",
     "label": "विज्ञापन / सूचना"
